@@ -121,7 +121,7 @@ For an Everygen voice instead of your own, say "Let me pick an Everygen voice" i
 - **Borders are today's**, from Natural Earth. They show who controls a place, not who is right. Check old or disputed borders.
 - **Check the rights** of every film and document yourself. The skill makes a table for you, but it isn't a lawyer.
 - **Make your own stories.** Copy the look, never a channel's script, shots or logo.
-- **Tested on Windows 11** with Chrome and an NVIDIA card. The Mac steps and Everygen's voiceover step are not tested yet. If something breaks,
+- **Tested on Windows 11** with Chrome and an NVIDIA card. The Mac steps are not tested yet. If something breaks,
   [open an issue](https://github.com/emilsvenssonf/vox-style-videos/issues).
 
 **Remove it:** delete `.claude/skills/vox-style-videos` in your home folder.

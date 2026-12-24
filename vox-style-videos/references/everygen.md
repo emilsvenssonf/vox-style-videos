@@ -2,7 +2,7 @@
 
 Everygen is a connector with its own paid plan (everygen.ai). Its tool names below start with a prefix that differs per computer: search by the last part. If no Everygen tool exists, tell the user once how to connect it (Claude's settings, Connectors), and go on with the fallback.
 
-Before the first step that costs credits: `estimate_generation_cost`, tell the user, wait for a yes. At the end, say what was spent.
+Before the first step that costs credits: tell the user the price, wait for a yes. `estimate_generation_cost` quotes pictures and video only. A 45-second voiceover (662 characters) cost 1 credit in a test. At the end, say what was spent.
 
 | Step | Everygen tool | You | Without Everygen |
 |---|---|---|---|
@@ -29,7 +29,7 @@ Put the checked facts in the prompt and add "use these facts, add no others". Th
 So compare every line with the facts, remove what was added, put quotes back word for word, and read it aloud in your head. No sentence over 20 words.
 
 ## Voice
-`list_voices` opens a picker for the user. Wait for their choice, never pick for them. Then send the whole script in one call, so the voice keeps its flow. Write numbers and names the way they should sound if the voice gets them wrong, but keep the normal spelling in `script.txt`.
+`list_voices` opens a picker for the user. Wait for their choice, never pick for them. Then send the whole script in one call, so the voice keeps its flow, without the `[1.4]` pause marks. Save the file from `audioUrl` in the project and run `voice.py ready` on it. Write numbers and names the way they should sound if the voice gets them wrong, but keep the normal spelling in `script.txt`.
 If the call fails with "Choose one of our voices or your own saved voice", the saved voice is gone: let the user pick again, or record.
 
 ## Music
